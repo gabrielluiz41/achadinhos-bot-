@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-01T15:56:45+00:00",
+  "quando": "2026-12-02T13:04:53+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 450,
+      "produtos": 300,
       "colunas": [
         "itemId",
         "shopId",
@@ -78,35 +78,35 @@
       "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110450,
+  "candidatos": 110300,
   "bloqueios": {
-    "preco_ou_estoque": 27550,
-    "categoria": 2125,
-    "desconto_suspeito": 740,
-    "bebe_seguranca": 108,
-    "saude": 475,
-    "armas": 457,
-    "replica": 220,
-    "fumo": 134,
-    "adulto": 59,
-    "qualidade": 63,
-    "repetido_14d": 12
+    "preco_ou_estoque": 27915,
+    "categoria": 2119,
+    "replica": 234,
+    "armas": 467,
+    "fumo": 116,
+    "desconto_suspeito": 755,
+    "saude": 467,
+    "qualidade": 62,
+    "bebe_seguranca": 98,
+    "adulto": 50,
+    "repetido_14d": 11
   },
   "gerados": [
     {
-      "id": "418205294-22696241891",
-      "quando": "2026-12-01T15:56:45+00:00",
-      "titulo": "ANA1108 Conjunto com 13 unidades Pincéis De Maquiagem Contorno Kabuki Profissional",
-      "preco": 11.98,
-      "nicho": "maquiagem",
-      "gancho": "Amigo secreto resolvido",
+      "id": "908280603-23793592187",
+      "quando": "2026-12-02T13:04:53+00:00",
+      "titulo": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
+      "preco": 21.06,
+      "nicho": "pet",
+      "gancho": "Presente bom e barato",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mmvxxzgnjh1g4c",
-      "preco_original": 29.22,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
+      "preco_original": 39.0,
       "arquivos": [
-        "20261201-1556-1-capa.png",
-        "20261201-1556-1.mp4"
+        "20261202-1304-1-capa.png",
+        "20261202-1304-1.mp4"
       ],
       "publicado": false
     }
