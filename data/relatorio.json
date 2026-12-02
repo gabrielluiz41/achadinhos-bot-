@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-02T13:04:53+00:00",
+  "quando": "2026-12-02T16:43:54+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 300,
+      "produtos": 521,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110300,
+  "candidatos": 110521,
   "bloqueios": {
-    "preco_ou_estoque": 27915,
+    "preco_ou_estoque": 27949,
     "categoria": 2119,
-    "replica": 234,
-    "armas": 467,
+    "replica": 235,
+    "armas": 468,
     "fumo": 116,
-    "desconto_suspeito": 755,
-    "saude": 467,
+    "desconto_suspeito": 773,
+    "saude": 466,
     "qualidade": 62,
     "bebe_seguranca": 98,
     "adulto": 50,
-    "repetido_14d": 11
+    "repetido_14d": 20
   },
   "gerados": [
     {
-      "id": "908280603-23793592187",
-      "quando": "2026-12-02T13:04:53+00:00",
-      "titulo": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "preco": 21.06,
-      "nicho": "pet",
-      "gancho": "Presente bom e barato",
+      "id": "1495626487-22998814700",
+      "quando": "2026-12-02T16:43:54+00:00",
+      "titulo": "Saia Tapete Base Árvore De Natal Decoração Papai Noel Enfeite Natalino Luxo LuvinCo",
+      "preco": 24.99,
+      "nicho": "arvore de natal",
+      "gancho": "Por que ninguém me contou",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "preco_original": 39.0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mtnu9cc1knb5cd",
+      "preco_original": 47.15,
       "arquivos": [
-        "20261202-1304-1-capa.png",
-        "20261202-1304-1.mp4"
+        "20261202-1643-1-capa.png",
+        "20261202-1643-1.mp4"
       ],
       "publicado": false
     }
