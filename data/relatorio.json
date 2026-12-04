@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-04T10:36:43+00:00",
+  "quando": "2026-12-04T22:27:09+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 795,
+      "produtos": 350,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "enfeite de natal: 10000 error [10000]: System Error; smartwatch: 10000 error [10000]: System Error; caixa de som: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110795,
+  "candidatos": 110350,
   "bloqueios": {
-    "armas": 486,
-    "preco_ou_estoque": 27561,
+    "armas": 485,
+    "preco_ou_estoque": 27525,
     "categoria": 2099,
-    "desconto_suspeito": 845,
-    "saude": 526,
-    "replica": 232,
-    "fumo": 127,
+    "desconto_suspeito": 832,
+    "saude": 513,
+    "replica": 229,
+    "fumo": 120,
     "adulto": 44,
     "bebe_seguranca": 108,
-    "repetido_14d": 25,
-    "qualidade": 76
+    "repetido_14d": 15,
+    "qualidade": 75
   },
   "gerados": [
     {
-      "id": "711418084-13494334390",
-      "quando": "2026-12-04T10:36:43+00:00",
-      "titulo": "Cílios Fadvan W 4D Extensão De Cílios Alongamento W Novidade Volume Híbrido Maquiagem",
-      "preco": 21.99,
-      "nicho": "maquiagem",
-      "gancho": "Antes e depois em segundos",
+      "id": "711418084-15295040993",
+      "quando": "2026-12-04T22:27:09+00:00",
+      "titulo": "FADVAN Cílios Volume Formato YY 0,05 0,07 C D L M 6-15MM Olhos de Raposa Cílios Brasileiras",
+      "preco": 14.99,
+      "nicho": "",
+      "gancho": "Não acredito nesse preço",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md41zddja3uz7d",
-      "preco_original": 68.72,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlr77latlix1d9",
+      "preco_original": 46.84,
       "arquivos": [
-        "20261204-1036-1-capa.png",
-        "20261204-1036-1.mp4"
+        "20261204-2227-1-capa.png",
+        "20261204-2227-1.mp4"
       ],
       "publicado": false
     }
