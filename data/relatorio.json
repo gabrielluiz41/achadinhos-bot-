@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-06T02:14:42+00:00",
+  "quando": "2026-12-06T07:19:24+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 573,
+      "produtos": 848,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "fita led rgb: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; amigo secreto: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error; smartwatch: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110573,
+  "candidatos": 110848,
   "bloqueios": {
-    "preco_ou_estoque": 27690,
+    "preco_ou_estoque": 27722,
     "replica": 250,
-    "desconto_suspeito": 737,
+    "desconto_suspeito": 746,
     "categoria": 2265,
-    "saude": 496,
+    "saude": 495,
     "bebe_seguranca": 120,
     "fumo": 126,
     "armas": 448,
     "qualidade": 83,
     "adulto": 49,
-    "repetido_14d": 23
+    "repetido_14d": 22
   },
   "gerados": [
     {
-      "id": "50315143162",
-      "quando": "2026-12-06T02:14:42+00:00",
-      "titulo": "Kit Com 12 Tambor Enfeites Para Árvore De Natal",
-      "preco": 12.9,
-      "nicho": "arvore de natal",
-      "gancho": "Todo mundo precisa disso",
-      "fonte": "oficial",
+      "id": "711418084-21235699753",
+      "quando": "2026-12-06T07:19:24+00:00",
+      "titulo": "Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes Profissionais Suaves",
+      "preco": 22.25,
+      "nicho": "",
+      "gancho": "Quanto você pagaria nisso?",
+      "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mra6zcpeng90b5",
-      "preco_original": 39.9,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlr6x8dggpa8d1",
+      "preco_original": 58.55,
       "arquivos": [
-        "20261206-0214-1-capa.png",
-        "20261206-0214-1.mp4"
+        "20261206-0719-1-capa.png",
+        "20261206-0719-1.mp4"
       ],
       "publicado": false
     }
