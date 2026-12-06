@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-06T07:19:24+00:00",
+  "quando": "2026-12-06T22:20:24+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 848,
+      "produtos": 598,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error; smartwatch: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110848,
+  "candidatos": 110598,
   "bloqueios": {
-    "preco_ou_estoque": 27722,
-    "replica": 250,
-    "desconto_suspeito": 746,
+    "preco_ou_estoque": 27723,
+    "replica": 249,
+    "desconto_suspeito": 727,
     "categoria": 2265,
-    "saude": 495,
+    "saude": 498,
     "bebe_seguranca": 120,
-    "fumo": 126,
+    "fumo": 119,
     "armas": 448,
-    "qualidade": 83,
+    "qualidade": 82,
     "adulto": 49,
     "repetido_14d": 22
   },
   "gerados": [
     {
-      "id": "711418084-21235699753",
-      "quando": "2026-12-06T07:19:24+00:00",
-      "titulo": "Fadvan 5D W Extensões De Cílios Em Forma De 0.07 C/D Faux Mink Natural Lashes Profissionais Suaves",
-      "preco": 22.25,
-      "nicho": "",
-      "gancho": "Quanto você pagaria nisso?",
+      "id": "1704899357-58203253820",
+      "quando": "2026-12-06T22:20:24+00:00",
+      "titulo": "Bastão Mordedor Natural para Gato – Alívio do Estresse e Saúde Bucal",
+      "preco": 10.99,
+      "nicho": "pet",
+      "gancho": "Testei no meu cachorro",
       "fonte": "openapi",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlr6x8dggpa8d1",
-      "preco_original": 58.55,
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mq71xu1wtngjf5",
+      "preco_original": 35.45,
       "arquivos": [
-        "20261206-0719-1-capa.png",
-        "20261206-0719-1.mp4"
+        "20261206-2220-1-capa.png",
+        "20261206-2220-1.mp4"
       ],
       "publicado": false
     }
