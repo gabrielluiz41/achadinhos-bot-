@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-05T22:15:40+00:00",
+  "quando": "2026-12-06T02:14:42+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 300,
+      "produtos": 573,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
+      "erro": "fita led rgb: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; amigo secreto: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110300,
+  "candidatos": 110573,
   "bloqueios": {
-    "preco_ou_estoque": 27448,
-    "desconto_suspeito": 746,
-    "categoria": 2200,
-    "adulto": 47,
-    "armas": 436,
-    "fumo": 107,
-    "bebe_seguranca": 103,
-    "replica": 222,
-    "saude": 509,
-    "qualidade": 55,
-    "repetido_14d": 9
+    "preco_ou_estoque": 27690,
+    "replica": 250,
+    "desconto_suspeito": 737,
+    "categoria": 2265,
+    "saude": 496,
+    "bebe_seguranca": 120,
+    "fumo": 126,
+    "armas": 448,
+    "qualidade": 83,
+    "adulto": 49,
+    "repetido_14d": 23
   },
   "gerados": [
     {
-      "id": "1088587093-58221443687",
-      "quando": "2026-12-05T22:15:40+00:00",
-      "titulo": "Toalha De Mesa Natal 4 6 8 Lugares Tecido Oxford Mesa Posta Ceia De Natal Estampas Variadas Natalina",
-      "preco": 29.9,
-      "nicho": "mesa de natal",
-      "gancho": "Mesa posta por quase nada",
-      "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mursr1sp4z5ud3",
-      "preco_original": 80.81,
+      "id": "50315143162",
+      "quando": "2026-12-06T02:14:42+00:00",
+      "titulo": "Kit Com 12 Tambor Enfeites Para Árvore De Natal",
+      "preco": 12.9,
+      "nicho": "arvore de natal",
+      "gancho": "Todo mundo precisa disso",
+      "fonte": "oficial",
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mra6zcpeng90b5",
+      "preco_original": 39.9,
       "arquivos": [
-        "20261205-2215-1-capa.png",
-        "20261205-2215-1.mp4"
+        "20261206-0214-1-capa.png",
+        "20261206-0214-1.mp4"
       ],
       "publicado": false
     }
