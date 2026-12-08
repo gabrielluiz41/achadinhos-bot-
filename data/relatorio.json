@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-08T07:04:10+00:00",
+  "quando": "2026-12-08T10:50:31+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 919,
+      "produtos": 450,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "climatizador: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110919,
+  "candidatos": 110450,
   "bloqueios": {
-    "preco_ou_estoque": 27748,
-    "desconto_suspeito": 815,
+    "preco_ou_estoque": 27738,
+    "desconto_suspeito": 783,
     "saude": 509,
     "categoria": 2122,
-    "replica": 234,
+    "replica": 232,
     "armas": 438,
-    "fumo": 125,
+    "fumo": 118,
     "bebe_seguranca": 121,
-    "qualidade": 74,
+    "qualidade": 73,
     "adulto": 45,
-    "repetido_14d": 23
+    "repetido_14d": 12
   },
   "gerados": [
     {
-      "id": "430136280-45968783448",
-      "quando": "2026-12-08T07:04:10+00:00",
-      "titulo": "Saia para Árvore de Natal Redonda 75cm Feltro Vermelha e Dourado Base Decorativa com Laço",
-      "preco": 27.99,
-      "nicho": "arvore de natal",
-      "gancho": "Custou menos que um lanche",
+      "id": "1284883381-22693531487",
+      "quando": "2026-12-08T10:50:31+00:00",
+      "titulo": "Escova Removedor de Pelos Cachorro Gatos  Multifuncional Roupas Remoção De Pó DT9461",
+      "preco": 13.99,
+      "nicho": "pet",
+      "gancho": "Achei e é barato",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mtx5uoopw64j75",
-      "preco_original": 69.97,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262e-mlpeaojqajns37",
+      "preco_original": 41.15,
       "arquivos": [
-        "20261208-0704-1-capa.png",
-        "20261208-0704-1.mp4"
+        "20261208-1050-1-capa.png",
+        "20261208-1050-1.mp4"
       ],
       "publicado": false
     }
