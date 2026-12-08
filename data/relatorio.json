@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-07T07:53:52+00:00",
+  "quando": "2026-12-08T04:14:29+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 966,
+      "produtos": 868,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": ""
+      "erro": "caneca: 10000 error [10000]: System Error; organizador de mala: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110966,
+  "candidatos": 110868,
   "bloqueios": {
-    "categoria": 2089,
-    "preco_ou_estoque": 27615,
-    "saude": 527,
-    "replica": 247,
-    "desconto_suspeito": 804,
-    "bebe_seguranca": 120,
-    "armas": 494,
-    "fumo": 122,
-    "adulto": 51,
-    "qualidade": 86,
-    "repetido_14d": 26
+    "preco_ou_estoque": 27776,
+    "desconto_suspeito": 808,
+    "saude": 511,
+    "categoria": 2122,
+    "replica": 234,
+    "armas": 438,
+    "fumo": 125,
+    "bebe_seguranca": 121,
+    "qualidade": 74,
+    "adulto": 45,
+    "repetido_14d": 21
   },
   "gerados": [
     {
-      "id": "19698675065",
-      "quando": "2026-12-07T07:53:52+00:00",
-      "titulo": "Caneca com Alça Disney Mickey Minnie Infantil 360 ml Personagens Plasútil",
-      "preco": 14.9,
-      "nicho": "caneca",
-      "gancho": "Presente que ninguém devolve",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcusjm7mrho2d1",
-      "preco_original": 39.9,
+      "id": "411839742-17292590903",
+      "quando": "2026-12-08T04:14:29+00:00",
+      "titulo": "Pulseira Oceano Silicone Para Smart Watch Smartwatch e Iwo 38mm 40mm 41mm 42mm 44mm 45mm 49mm Ultra serie 8",
+      "preco": 10.99,
+      "nicho": "smartwatch",
+      "gancho": "Coisas inúteis que eu amo",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-23020-c2wixduf3dnva4",
+      "preco_original": 35.45,
       "arquivos": [
-        "20261207-0753-1-capa.png",
-        "20261207-0753-1.mp4"
+        "20261208-0414-1-capa.png",
+        "20261208-0414-1.mp4"
       ],
       "publicado": false
     }
