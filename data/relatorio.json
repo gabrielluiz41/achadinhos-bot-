@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-10T09:25:01+00:00",
+  "quando": "2026-12-10T14:19:28+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 650,
+      "produtos": 350,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,39 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110650,
+  "candidatos": 110350,
   "bloqueios": {
-    "preco_ou_estoque": 27502,
+    "preco_ou_estoque": 27480,
     "categoria": 2145,
-    "desconto_suspeito": 758,
-    "replica": 237,
-    "armas": 444,
-    "saude": 488,
+    "desconto_suspeito": 738,
+    "replica": 236,
+    "armas": 443,
+    "saude": 485,
     "fumo": 118,
     "adulto": 58,
     "bebe_seguranca": 119,
     "qualidade": 73,
-    "repetido_14d": 18
+    "repetido_14d": 17,
+    "sem_foto_boa": 1
   },
   "gerados": [
     {
-      "id": "1495626487-18198318921",
-      "quando": "2026-12-10T09:25:01+00:00",
-      "titulo": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
-      "preco": 109.9,
-      "nicho": "arvore de natal",
-      "gancho": "Natal de revista, preço baixo",
+      "id": "711418084-23791198536",
+      "quando": "2026-12-10T14:19:28+00:00",
+      "titulo": "Pestanas Fadvan Real 6D W 0.07 Extensões De C/D/L 8-15mm Profissionais Suaves Naturais",
+      "preco": 24.99,
+      "nicho": "",
+      "gancho": "Ninguém acerta esse preço",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
-      "preco_original": 192.81,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6ouqosnwx16",
+      "preco_original": 83.3,
       "arquivos": [
-        "20261210-0925-1-capa.png",
-        "20261210-0925-1.mp4"
+        "20261210-1419-1-capa.png",
+        "20261210-1419-1.mp4"
       ],
       "publicado": false
     }
