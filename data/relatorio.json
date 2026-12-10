@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-10T05:38:45+00:00",
+  "quando": "2026-12-10T09:25:01+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 945,
+      "produtos": 650,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110945,
+  "candidatos": 110650,
   "bloqueios": {
-    "preco_ou_estoque": 27535,
+    "preco_ou_estoque": 27502,
     "categoria": 2145,
-    "desconto_suspeito": 776,
-    "replica": 238,
+    "desconto_suspeito": 758,
+    "replica": 237,
     "armas": 444,
-    "saude": 493,
-    "fumo": 125,
+    "saude": 488,
+    "fumo": 118,
     "adulto": 58,
     "bebe_seguranca": 119,
-    "qualidade": 74,
-    "repetido_14d": 21
+    "qualidade": 73,
+    "repetido_14d": 18
   },
   "gerados": [
     {
-      "id": "44520104567",
-      "quando": "2026-12-10T05:38:45+00:00",
-      "titulo": "Pisca Pisca LED 100 Luzes 10 Metros Fio Verde 8 Funções Quente e Frio para Festa e Decoração Natal",
-      "preco": 21.9,
-      "nicho": "fita led",
-      "gancho": "Réveillon gastando quase nada",
-      "fonte": "oficial",
+      "id": "1495626487-18198318921",
+      "quando": "2026-12-10T09:25:01+00:00",
+      "titulo": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
+      "preco": 109.9,
+      "nicho": "arvore de natal",
+      "gancho": "Natal de revista, preço baixo",
+      "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-muwf35hubhmr61",
-      "preco_original": 69.9,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
+      "preco_original": 192.81,
       "arquivos": [
-        "20261210-0538-1-capa.png",
-        "20261210-0538-1.mp4"
+        "20261210-0925-1-capa.png",
+        "20261210-0925-1.mp4"
       ],
       "publicado": false
     }
