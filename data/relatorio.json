@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-11T14:55:08+00:00",
+  "quando": "2026-12-12T07:36:52+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 248,
+      "produtos": 968,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": ""
     }
   },
-  "candidatos": 110248,
+  "candidatos": 110968,
   "bloqueios": {
-    "preco_ou_estoque": 27497,
-    "armas": 432,
-    "saude": 518,
-    "desconto_suspeito": 734,
-    "categoria": 2179,
-    "fumo": 139,
-    "bebe_seguranca": 101,
-    "replica": 251,
-    "adulto": 50,
-    "qualidade": 73,
-    "repetido_14d": 6
+    "preco_ou_estoque": 27424,
+    "categoria": 2129,
+    "desconto_suspeito": 864,
+    "replica": 244,
+    "saude": 517,
+    "armas": 473,
+    "bebe_seguranca": 112,
+    "fumo": 103,
+    "qualidade": 72,
+    "adulto": 56,
+    "repetido_14d": 26
   },
   "gerados": [
     {
-      "id": "1679523081-58203658903",
-      "quando": "2026-12-11T14:55:08+00:00",
-      "titulo": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB-SE3095",
-      "preco": 14.45,
-      "nicho": "eletroportatil",
-      "gancho": "Dona Cida fez a conta",
+      "id": "343841961-55870368695",
+      "quando": "2026-12-12T07:36:52+00:00",
+      "titulo": "Kit Flores de Natal para Decorar Árvore, Guirlanda e Festão",
+      "preco": 27.99,
+      "nicho": "enfeite natal",
+      "gancho": "Errei feio esse preço",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjplw82q41s615",
-      "preco_original": 46.61,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-muxfgcip70n60c",
+      "preco_original": 69.97,
       "arquivos": [
-        "20261211-1455-1-capa.png",
-        "20261211-1455-1.mp4"
+        "20261212-0736-1-capa.png",
+        "20261212-0736-1.mp4"
       ],
       "publicado": false
     }
