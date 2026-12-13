@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-13T05:54:57+00:00",
+  "quando": "2026-12-13T09:04:26+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 920,
+      "produtos": 450,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "mini game: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110920,
+  "candidatos": 110450,
   "bloqueios": {
-    "preco_ou_estoque": 27253,
+    "preco_ou_estoque": 27241,
     "bebe_seguranca": 118,
-    "desconto_suspeito": 837,
+    "desconto_suspeito": 799,
     "categoria": 2064,
-    "saude": 493,
-    "replica": 238,
-    "fumo": 131,
-    "armas": 451,
+    "saude": 490,
+    "replica": 237,
+    "fumo": 124,
+    "armas": 450,
     "adulto": 63,
-    "qualidade": 80,
-    "repetido_14d": 25
+    "qualidade": 79,
+    "repetido_14d": 20
   },
   "gerados": [
     {
-      "id": "22994355537",
-      "quando": "2026-12-13T05:54:57+00:00",
-      "titulo": "JOGO AMERICANO SUSPLAT 4/6/8 PECAS ROSE / DOURADO / PRATA NATAL / ANO NOVO",
-      "preco": 29.99,
-      "nicho": "mesa de natal",
-      "gancho": "Presente bom e barato",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me01gnlpaebn29",
-      "preco_original": 80.0,
+      "id": "1534000949-22899046303",
+      "quando": "2026-12-13T09:04:26+00:00",
+      "titulo": "10M/20M LEDs Solar Luzes Corda Lâmpada Ao Ar Livre De Fadas À Prova D'água árvore de natal （luzes de Natal） disponíveis",
+      "preco": 25.99,
+      "nicho": "arvore de natal",
+      "gancho": "Natal inteiro gastando pouco",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg3ww607ilfk2d",
+      "preco_original": 66.64,
       "arquivos": [
-        "20261213-0554-1-capa.png",
-        "20261213-0554-1.mp4"
+        "20261213-0904-1-capa.png",
+        "20261213-0904-1.mp4"
       ],
       "publicado": false
     }
