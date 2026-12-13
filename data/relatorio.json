@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-12T14:42:31+00:00",
+  "quando": "2026-12-13T05:54:57+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 347,
+      "produtos": 920,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
+      "erro": "mini game: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110347,
+  "candidatos": 110920,
   "bloqueios": {
-    "preco_ou_estoque": 27375,
-    "categoria": 2129,
-    "desconto_suspeito": 805,
-    "replica": 242,
-    "saude": 507,
-    "armas": 472,
-    "bebe_seguranca": 112,
-    "fumo": 103,
-    "qualidade": 72,
-    "adulto": 56,
-    "repetido_14d": 8
+    "preco_ou_estoque": 27253,
+    "bebe_seguranca": 118,
+    "desconto_suspeito": 837,
+    "categoria": 2064,
+    "saude": 493,
+    "replica": 238,
+    "fumo": 131,
+    "armas": 451,
+    "adulto": 63,
+    "qualidade": 80,
+    "repetido_14d": 25
   },
   "gerados": [
     {
-      "id": "415175805-21197619864",
-      "quando": "2026-12-12T14:42:31+00:00",
-      "titulo": "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto",
-      "preco": 24.2,
-      "nicho": "fita led",
-      "gancho": "Essa luz mudou meu quarto",
-      "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820li-mqxcohw0hhqcb7",
-      "preco_original": 69.14,
+      "id": "22994355537",
+      "quando": "2026-12-13T05:54:57+00:00",
+      "titulo": "JOGO AMERICANO SUSPLAT 4/6/8 PECAS ROSE / DOURADO / PRATA NATAL / ANO NOVO",
+      "preco": 29.99,
+      "nicho": "mesa de natal",
+      "gancho": "Presente bom e barato",
+      "fonte": "oficial",
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me01gnlpaebn29",
+      "preco_original": 80.0,
       "arquivos": [
-        "20261212-1442-1-capa.png",
-        "20261212-1442-1.mp4"
+        "20261213-0554-1-capa.png",
+        "20261213-0554-1.mp4"
       ],
       "publicado": false
     }
