@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-14T13:53:47+00:00",
+  "quando": "2026-12-15T11:57:49+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 748,
+      "produtos": 621,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
+      "erro": "papel de presente: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; amigo secreto: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110748,
+  "candidatos": 110621,
   "bloqueios": {
-    "preco_ou_estoque": 27529,
-    "saude": 504,
-    "categoria": 2210,
-    "replica": 232,
-    "bebe_seguranca": 121,
-    "armas": 490,
-    "desconto_suspeito": 772,
-    "adulto": 48,
-    "fumo": 130,
-    "qualidade": 74,
-    "repetido_14d": 22
+    "preco_ou_estoque": 27592,
+    "fumo": 116,
+    "replica": 227,
+    "categoria": 2116,
+    "desconto_suspeito": 844,
+    "armas": 480,
+    "saude": 479,
+    "bebe_seguranca": 104,
+    "adulto": 59,
+    "qualidade": 68,
+    "repetido_14d": 24
   },
   "gerados": [
     {
-      "id": "1049584869-23592921540",
-      "quando": "2026-12-14T13:53:47+00:00",
-      "titulo": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
-      "preco": 13.59,
-      "nicho": "pet",
-      "gancho": "Barato ou caro? Chuta aí",
+      "id": "987393610-19199068724",
+      "quando": "2026-12-15T11:57:49+00:00",
+      "titulo": "Fita LED RGB 3528 5m 300 Leds com Controle Decoração Casa Loja Gesso Teto Sanca Vitrine",
+      "preco": 12.49,
+      "nicho": "fita led",
+      "gancho": "Casa de Natal gastando pouco",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
-      "preco_original": 38.83,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbks-lnuai947xors77",
+      "preco_original": 40.29,
       "arquivos": [
-        "20261214-1353-1-capa.png",
-        "20261214-1353-1.mp4"
+        "20261215-1157-1-capa.png",
+        "20261215-1157-1.mp4"
       ],
       "publicado": false
     }
