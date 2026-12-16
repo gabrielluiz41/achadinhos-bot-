@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-16T11:42:05+00:00",
+  "quando": "2026-12-16T22:35:32+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 397,
+      "produtos": 174,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110397,
+  "candidatos": 110174,
   "bloqueios": {
-    "desconto_suspeito": 794,
-    "preco_ou_estoque": 27748,
+    "desconto_suspeito": 779,
+    "preco_ou_estoque": 27750,
     "categoria": 2192,
-    "armas": 470,
-    "saude": 533,
+    "armas": 469,
+    "saude": 526,
     "bebe_seguranca": 117,
     "replica": 219,
     "fumo": 109,
     "adulto": 59,
     "qualidade": 62,
-    "repetido_14d": 10
+    "repetido_14d": 11
   },
   "gerados": [
     {
-      "id": "421446882-20099202888",
-      "quando": "2026-12-16T11:42:05+00:00",
-      "titulo": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
-      "preco": 21.9,
-      "nicho": "luminaria",
-      "gancho": "Quarto virou outro lugar",
+      "id": "1495626487-22998814700",
+      "quando": "2026-12-16T22:35:32+00:00",
+      "titulo": "Saia Tapete Base Árvore De Natal Decoração Papai Noel Enfeite Natalino Luxo LuvinCo",
+      "preco": 24.99,
+      "nicho": "arvore de natal",
+      "gancho": "Quanto você pagaria nisso?",
       "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
-      "preco_original": 59.19,
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mtnu9cc1knb5cd",
+      "preco_original": 47.15,
       "arquivos": [
-        "20261216-1142-1-capa.png",
-        "20261216-1142-1.mp4"
+        "20261216-2235-1-capa.png",
+        "20261216-2235-1.mp4"
       ],
       "publicado": false
     }
