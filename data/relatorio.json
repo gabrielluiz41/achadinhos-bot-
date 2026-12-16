@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-15T19:27:57+00:00",
+  "quando": "2026-12-16T07:21:29+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 450,
+      "produtos": 968,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "enfeite de natal: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error"
+      "erro": ""
     }
   },
-  "candidatos": 110450,
+  "candidatos": 110968,
   "bloqueios": {
-    "preco_ou_estoque": 27566,
-    "fumo": 124,
-    "replica": 228,
-    "categoria": 2116,
-    "desconto_suspeito": 819,
-    "armas": 481,
-    "saude": 473,
-    "bebe_seguranca": 104,
+    "desconto_suspeito": 840,
+    "preco_ou_estoque": 27800,
+    "categoria": 2192,
+    "armas": 471,
+    "saude": 539,
+    "bebe_seguranca": 117,
+    "replica": 221,
+    "fumo": 117,
     "adulto": 59,
-    "qualidade": 69,
-    "repetido_14d": 15
+    "qualidade": 63,
+    "repetido_14d": 26
   },
   "gerados": [
     {
-      "id": "58211619517",
-      "quando": "2026-12-15T19:27:57+00:00",
-      "titulo": "H'maston CJ-93 Suporte De Celular 360° Para Carro Suporte Suporte Ajuste Extensível",
-      "preco": 29.99,
-      "nicho": "suporte celular",
-      "gancho": "Antes e depois em segundos",
-      "fonte": "oficial",
+      "id": "418205294-22696241891",
+      "quando": "2026-12-16T07:21:29+00:00",
+      "titulo": "ANA1108 Conjunto com 13 unidades Pincéis De Maquiagem Contorno Kabuki Profissional",
+      "preco": 11.98,
+      "nicho": "maquiagem",
+      "gancho": "Top 3 presentes até 20",
+      "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-motc1n7i6cqoda",
-      "preco_original": 99.0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mmvxxzgnjh1g4c",
+      "preco_original": 29.22,
       "arquivos": [
-        "20261215-1927-1-capa.png",
-        "20261215-1927-1.mp4"
+        "20261216-0721-1-capa.png",
+        "20261216-0721-1.mp4"
       ],
       "publicado": false
     }
