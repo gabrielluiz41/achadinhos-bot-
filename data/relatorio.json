@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-16T09:29:01+00:00",
+  "quando": "2026-12-16T11:42:05+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 621,
+      "produtos": 397,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "caneca: 10000 error [10000]: System Error; panela: 10000 error [10000]: System Error; organizador de mala: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110621,
+  "candidatos": 110397,
   "bloqueios": {
-    "desconto_suspeito": 809,
-    "preco_ou_estoque": 27794,
+    "desconto_suspeito": 794,
+    "preco_ou_estoque": 27748,
     "categoria": 2192,
     "armas": 470,
-    "saude": 539,
+    "saude": 533,
     "bebe_seguranca": 117,
-    "replica": 221,
-    "fumo": 117,
+    "replica": 219,
+    "fumo": 109,
     "adulto": 59,
-    "qualidade": 63,
-    "repetido_14d": 24
+    "qualidade": 62,
+    "repetido_14d": 10
   },
   "gerados": [
     {
-      "id": "23094087097",
-      "quando": "2026-12-16T09:29:01+00:00",
-      "titulo": "pulseira novo loop(Gao Shan) Alpina de 49mm compatível apple watch e smartwatch 45 44 42 41 40 38mm",
-      "preco": 7.99,
-      "nicho": "smartwatch",
-      "gancho": "Parece caro, juro que não",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7raut-maq20zih5276bd",
-      "preco_original": 19.99,
+      "id": "421446882-20099202888",
+      "quando": "2026-12-16T11:42:05+00:00",
+      "titulo": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
+      "preco": 21.9,
+      "nicho": "luminaria",
+      "gancho": "Quarto virou outro lugar",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
+      "preco_original": 59.19,
       "arquivos": [
-        "20261216-0929-1-capa.png",
-        "20261216-0929-1.mp4"
+        "20261216-1142-1-capa.png",
+        "20261216-1142-1.mp4"
       ],
       "publicado": false
     }
