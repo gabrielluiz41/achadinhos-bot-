@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-17T05:40:48+00:00",
+  "quando": "2026-12-17T19:40:31+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 919,
+      "produtos": 350,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "smartwatch: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110919,
+  "candidatos": 110350,
   "bloqueios": {
-    "preco_ou_estoque": 27723,
+    "preco_ou_estoque": 27715,
     "categoria": 2141,
-    "armas": 489,
-    "desconto_suspeito": 798,
-    "replica": 251,
-    "saude": 535,
+    "armas": 487,
+    "desconto_suspeito": 762,
+    "replica": 249,
+    "saude": 524,
     "fumo": 104,
     "adulto": 45,
     "qualidade": 71,
     "bebe_seguranca": 114,
-    "repetido_14d": 29
+    "repetido_14d": 15
   },
   "gerados": [
     {
-      "id": "908280603-23793592187",
-      "quando": "2026-12-17T05:40:48+00:00",
-      "titulo": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "preco": 21.06,
-      "nicho": "pet",
-      "gancho": "Gasta o 13º direito",
+      "id": "638380156-58257501455",
+      "quando": "2026-12-17T19:40:31+00:00",
+      "titulo": "Pulseira  Silicone Compatível p/ Relógio Inteligente Smartwatch   38MM/40MM/41MM e 42MM/44MM/45MM/49MM",
+      "preco": 7.99,
+      "nicho": "smartwatch",
+      "gancho": "Por que ninguém me contou",
       "fonte": "openapi",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "preco_original": 39.0,
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mm7gx3r38zcw63",
+      "preco_original": 19.97,
       "arquivos": [
-        "20261217-0540-1-capa.png",
-        "20261217-0540-1.mp4"
+        "20261217-1940-1-capa.png",
+        "20261217-1940-1.mp4"
       ],
       "publicado": false
     }
