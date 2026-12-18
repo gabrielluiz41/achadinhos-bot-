@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-18T05:07:25+00:00",
+  "quando": "2026-12-18T19:39:54+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 822,
+      "produtos": 400,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "toalha de mesa natal: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; mini game: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110822,
+  "candidatos": 110400,
   "bloqueios": {
-    "preco_ou_estoque": 27564,
-    "armas": 469,
-    "saude": 530,
+    "preco_ou_estoque": 27557,
+    "armas": 468,
+    "saude": 526,
     "categoria": 2153,
-    "desconto_suspeito": 764,
+    "desconto_suspeito": 732,
     "adulto": 50,
     "bebe_seguranca": 116,
-    "fumo": 150,
-    "replica": 222,
-    "qualidade": 74,
-    "repetido_14d": 33
+    "fumo": 142,
+    "replica": 220,
+    "qualidade": 73,
+    "repetido_14d": 20
   },
   "gerados": [
     {
-      "id": "1573953914-23998775294",
-      "quando": "2026-12-18T05:07:25+00:00",
-      "titulo": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
-      "preco": 69.99,
-      "nicho": "caixa de som",
-      "gancho": "Caixinha que surpreende",
+      "id": "711418084-13494334390",
+      "quando": "2026-12-18T19:39:54+00:00",
+      "titulo": "Cílios Fadvan W 4D Extensão De Cílios Alongamento W Novidade Volume Híbrido Maquiagem",
+      "preco": 21.99,
+      "nicho": "maquiagem",
+      "gancho": "Não acredito nesse preço",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqdt1hw2dc3ba",
-      "preco_original": 199.97,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6eay68vm295",
+      "preco_original": 68.72,
       "arquivos": [
-        "20261218-0507-1-capa.png",
-        "20261218-0507-1.mp4"
+        "20261218-1939-1-capa.png",
+        "20261218-1939-1.mp4"
       ],
       "publicado": false
     }
