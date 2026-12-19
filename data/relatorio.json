@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-19T19:03:54+00:00",
+  "quando": "2026-12-19T23:50:15+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 250,
+      "produtos": 300,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110250,
+  "candidatos": 110300,
   "bloqueios": {
-    "armas": 507,
-    "preco_ou_estoque": 27451,
-    "categoria": 2091,
-    "desconto_suspeito": 735,
-    "saude": 508,
-    "replica": 227,
-    "fumo": 131,
-    "bebe_seguranca": 104,
-    "adulto": 58,
-    "qualidade": 68,
-    "repetido_14d": 8
+    "preco_ou_estoque": 27786,
+    "replica": 250,
+    "categoria": 2097,
+    "desconto_suspeito": 754,
+    "saude": 470,
+    "bebe_seguranca": 109,
+    "armas": 469,
+    "fumo": 140,
+    "adulto": 49,
+    "qualidade": 66,
+    "repetido_14d": 19
   },
   "gerados": [
     {
-      "id": "1744896751-22899556632",
-      "quando": "2026-12-19T19:03:54+00:00",
-      "titulo": "Festão Aramado Galhos Verde Crua Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos",
-      "preco": 28.99,
-      "nicho": "enfeite natal",
-      "gancho": "Natal montado com pouco",
+      "id": "405019079-48118265176",
+      "quando": "2026-12-19T23:50:15+00:00",
+      "titulo": "Toalha de Mesa Natal Plástico Térmico Impermeável Diversas Estampas Mesas De 4, 6, 8 e 10 Cadeiras",
+      "preco": 16.9,
+      "nicho": "mesa de natal",
+      "gancho": "Réveillon gastando quase nada",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-llfonocbbfvae6",
-      "preco_original": 74.33,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mteiixg1lurm86",
+      "preco_original": 44.47,
       "arquivos": [
-        "20261219-1903-1-capa.png",
-        "20261219-1903-1.mp4"
+        "20261219-2350-1-capa.png",
+        "20261219-2350-1.mp4"
       ],
       "publicado": false
     }
