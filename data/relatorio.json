@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-21T00:21:21+00:00",
+  "quando": "2026-12-21T05:27:04+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 450,
+      "produtos": 968,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error"
+      "erro": ""
     }
   },
-  "candidatos": 110450,
+  "candidatos": 110968,
   "bloqueios": {
-    "preco_ou_estoque": 27838,
+    "preco_ou_estoque": 27880,
     "categoria": 2120,
-    "replica": 248,
-    "saude": 505,
-    "armas": 446,
+    "replica": 250,
+    "saude": 514,
+    "armas": 447,
     "bebe_seguranca": 105,
-    "desconto_suspeito": 735,
+    "desconto_suspeito": 784,
     "adulto": 61,
     "fumo": 142,
     "qualidade": 61,
-    "repetido_14d": 9
+    "repetido_14d": 29
   },
   "gerados": [
     {
-      "id": "43273248576",
-      "quando": "2026-12-21T00:21:21+00:00",
-      "titulo": "Pisca Pisca 9 Metros Decoração de Natal Festa 100 LEDs 8 funções 110V 220V Onistek ON-MS003",
-      "preco": 9.79,
-      "nicho": "fita led",
-      "gancho": "Comprei e amei",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g7-mflfy49gn40b76",
-      "preco_original": 29.9,
+      "id": "1158022763-22099011639",
+      "quando": "2026-12-21T05:27:04+00:00",
+      "titulo": "Enfeites De Natal Buque Galhos 45cm Bolha De Barba Longa Ouro E Prata Artificial Glitter Haste Decoração Árvore Natalino",
+      "preco": 19.99,
+      "nicho": "arvore de natal",
+      "gancho": "Montei gastando quase nada",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvhgwfw8rgg1e3",
+      "preco_original": 60.58,
       "arquivos": [
-        "20261221-0021-1-capa.png",
-        "20261221-0021-1.mp4"
+        "20261221-0527-1-capa.png",
+        "20261221-0527-1.mp4"
       ],
       "publicado": false
     }
