@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-21T05:27:04+00:00",
+  "quando": "2026-12-21T22:29:39+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 968,
+      "produtos": 200,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": ""
+      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110968,
+  "candidatos": 110200,
   "bloqueios": {
-    "preco_ou_estoque": 27880,
+    "preco_ou_estoque": 27834,
     "categoria": 2120,
-    "replica": 250,
-    "saude": 514,
+    "replica": 247,
+    "saude": 501,
     "armas": 447,
     "bebe_seguranca": 105,
-    "desconto_suspeito": 784,
+    "desconto_suspeito": 729,
     "adulto": 61,
-    "fumo": 142,
-    "qualidade": 61,
-    "repetido_14d": 29
+    "fumo": 134,
+    "qualidade": 60,
+    "repetido_14d": 9
   },
   "gerados": [
     {
-      "id": "1158022763-22099011639",
-      "quando": "2026-12-21T05:27:04+00:00",
-      "titulo": "Enfeites De Natal Buque Galhos 45cm Bolha De Barba Longa Ouro E Prata Artificial Glitter Haste Decoração Árvore Natalino",
-      "preco": 19.99,
-      "nicho": "arvore de natal",
-      "gancho": "Montei gastando quase nada",
+      "id": "1531826276-22694204664",
+      "quando": "2026-12-21T22:29:39+00:00",
+      "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+      "preco": 29.98,
+      "nicho": "utilidades casa",
+      "gancho": "Barato e muito útil",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvhgwfw8rgg1e3",
-      "preco_original": 60.58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
+      "preco_original": 99.93,
       "arquivos": [
-        "20261221-0527-1-capa.png",
-        "20261221-0527-1.mp4"
+        "20261221-2229-1-capa.png",
+        "20261221-2229-1.mp4"
       ],
       "publicado": false
     }
