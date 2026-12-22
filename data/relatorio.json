@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-21T22:29:39+00:00",
+  "quando": "2026-12-22T02:38:18+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 200,
+      "produtos": 871,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "climatizador: 10000 error [10000]: System Error; piscina inflavel: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110200,
+  "candidatos": 110871,
   "bloqueios": {
-    "preco_ou_estoque": 27834,
-    "categoria": 2120,
-    "replica": 247,
-    "saude": 501,
-    "armas": 447,
-    "bebe_seguranca": 105,
-    "desconto_suspeito": 729,
-    "adulto": 61,
-    "fumo": 134,
-    "qualidade": 60,
-    "repetido_14d": 9
+    "preco_ou_estoque": 28150,
+    "saude": 494,
+    "categoria": 2195,
+    "desconto_suspeito": 713,
+    "replica": 227,
+    "armas": 461,
+    "bebe_seguranca": 111,
+    "fumo": 137,
+    "adulto": 60,
+    "qualidade": 53,
+    "repetido_14d": 33
   },
   "gerados": [
     {
-      "id": "1531826276-22694204664",
-      "quando": "2026-12-21T22:29:39+00:00",
-      "titulo": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
-      "preco": 29.98,
-      "nicho": "utilidades casa",
-      "gancho": "Barato e muito útil",
+      "id": "1704899357-58203253820",
+      "quando": "2026-12-22T02:38:18+00:00",
+      "titulo": "Bastão Mordedor Natural para Gato – Alívio do Estresse e Saúde Bucal",
+      "preco": 10.99,
+      "nicho": "pet",
+      "gancho": "Testei: vale ou não vale?",
       "fonte": "openapi",
       "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
-      "preco_original": 99.93,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mq71xu1wtngjf5",
+      "preco_original": 35.45,
       "arquivos": [
-        "20261221-2229-1-capa.png",
-        "20261221-2229-1.mp4"
+        "20261222-0238-1-capa.png",
+        "20261222-0238-1.mp4"
       ],
       "publicado": false
     }
