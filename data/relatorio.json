@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-22T02:38:18+00:00",
+  "quando": "2026-12-22T06:36:12+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 871,
+      "produtos": 895,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "climatizador: 10000 error [10000]: System Error; piscina inflavel: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110871,
+  "candidatos": 110895,
   "bloqueios": {
-    "preco_ou_estoque": 28150,
-    "saude": 494,
+    "preco_ou_estoque": 28183,
+    "saude": 496,
     "categoria": 2195,
-    "desconto_suspeito": 713,
+    "desconto_suspeito": 706,
     "replica": 227,
     "armas": 461,
     "bebe_seguranca": 111,
     "fumo": 137,
     "adulto": 60,
     "qualidade": 53,
-    "repetido_14d": 33
+    "repetido_14d": 29
   },
   "gerados": [
     {
-      "id": "1704899357-58203253820",
-      "quando": "2026-12-22T02:38:18+00:00",
-      "titulo": "Bastão Mordedor Natural para Gato – Alívio do Estresse e Saúde Bucal",
-      "preco": 10.99,
-      "nicho": "pet",
-      "gancho": "Testei: vale ou não vale?",
+      "id": "1495626487-23394192585",
+      "quando": "2026-12-22T06:36:12+00:00",
+      "titulo": "Kit 60/100 Bolas de Natal + Estrela Mista Lisas Glitter Decoração Enfeite Árvore de Natal LuvinCo",
+      "preco": 69.99,
+      "nicho": "arvore de natal",
+      "gancho": "Natal de revista, preço baixo",
       "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mq71xu1wtngjf5",
-      "preco_original": 35.45,
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-muwn1kq7sqgy35",
+      "preco_original": 132.06,
       "arquivos": [
-        "20261222-0238-1-capa.png",
-        "20261222-0238-1.mp4"
+        "20261222-0636-1-capa.png",
+        "20261222-0636-1.mp4"
       ],
       "publicado": false
     }
