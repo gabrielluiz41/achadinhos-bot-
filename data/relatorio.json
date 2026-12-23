@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-22T20:47:18+00:00",
+  "quando": "2026-12-23T01:14:51+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 450,
+      "produtos": 200,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110450,
+  "candidatos": 110200,
   "bloqueios": {
-    "preco_ou_estoque": 28167,
-    "saude": 486,
-    "categoria": 2195,
-    "desconto_suspeito": 678,
-    "replica": 225,
-    "armas": 461,
-    "bebe_seguranca": 111,
-    "fumo": 129,
-    "adulto": 60,
-    "qualidade": 52,
-    "repetido_14d": 17
+    "preco_ou_estoque": 27984,
+    "categoria": 2166,
+    "armas": 454,
+    "saude": 492,
+    "fumo": 135,
+    "desconto_suspeito": 682,
+    "adulto": 52,
+    "replica": 244,
+    "bebe_seguranca": 92,
+    "qualidade": 65,
+    "repetido_14d": 11
   },
   "gerados": [
     {
-      "id": "22692668733",
-      "quando": "2026-12-22T20:47:18+00:00",
-      "titulo": "Squishmallows - Pelúcia De 12Cm - Amaro",
-      "preco": 22.48,
-      "nicho": "brinquedo",
-      "gancho": "Natal das crianças resolvido",
+      "id": "43131685631",
+      "quando": "2026-12-23T01:14:51+00:00",
+      "titulo": "Conjunto De Joias De Flor De Zircônia Rosa De Aço Inoxidável Vnox Para Bebês Meninas , Kit De Brinco De Colar Infantil ,",
+      "preco": 16.6,
+      "nicho": "bijuteria",
+      "gancho": "Testei pra você não errar",
       "fonte": "oficial",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rble-lon21a3dminr19",
-      "preco_original": 69.99,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mpd6ehie4ef667",
+      "preco_original": 53.33,
       "arquivos": [
-        "20261222-2047-1-capa.png",
-        "20261222-2047-1.mp4"
+        "20261223-0114-1-capa.png",
+        "20261223-0114-1.mp4"
       ],
       "publicado": false
     }
