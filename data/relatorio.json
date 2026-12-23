@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-23T01:14:51+00:00",
+  "quando": "2026-12-23T05:51:25+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 200,
+      "produtos": 919,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; fita led rgb: 10000 error [10000]: System Error"
+      "erro": "papel de presente: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110200,
+  "candidatos": 110919,
   "bloqueios": {
-    "preco_ou_estoque": 27984,
+    "preco_ou_estoque": 28034,
     "categoria": 2166,
-    "armas": 454,
-    "saude": 492,
+    "armas": 456,
+    "saude": 502,
     "fumo": 135,
-    "desconto_suspeito": 682,
+    "desconto_suspeito": 740,
     "adulto": 52,
-    "replica": 244,
+    "replica": 245,
     "bebe_seguranca": 92,
-    "qualidade": 65,
-    "repetido_14d": 11
+    "repetido_14d": 30,
+    "qualidade": 65
   },
   "gerados": [
     {
-      "id": "43131685631",
-      "quando": "2026-12-23T01:14:51+00:00",
-      "titulo": "Conjunto De Joias De Flor De Zircônia Rosa De Aço Inoxidável Vnox Para Bebês Meninas , Kit De Brinco De Colar Infantil ,",
-      "preco": 16.6,
-      "nicho": "bijuteria",
-      "gancho": "Testei pra você não errar",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mpd6ehie4ef667",
-      "preco_original": 53.33,
+      "id": "465623800-18498287249",
+      "quando": "2026-12-23T05:51:25+00:00",
+      "titulo": "Kit 6 Tampas Panela Silicone Universal Reutilizável Elástica",
+      "preco": 10.0,
+      "nicho": "panela",
+      "gancho": "Custou menos que um lanche",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mazkrlpqx573af",
+      "preco_original": 30.3,
       "arquivos": [
-        "20261223-0114-1-capa.png",
-        "20261223-0114-1.mp4"
+        "20261223-0551-1-capa.png",
+        "20261223-0551-1.mp4"
       ],
       "publicado": false
     }
