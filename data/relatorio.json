@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-24T05:55:19+00:00",
+  "quando": "2026-12-24T20:34:14+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 969,
+      "produtos": 300,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": ""
+      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110969,
+  "candidatos": 110300,
   "bloqueios": {
-    "preco_ou_estoque": 28011,
+    "preco_ou_estoque": 27967,
     "categoria": 2111,
-    "armas": 445,
-    "saude": 469,
-    "replica": 237,
-    "desconto_suspeito": 712,
-    "qualidade": 44,
+    "armas": 443,
+    "saude": 458,
+    "replica": 236,
+    "desconto_suspeito": 661,
+    "qualidade": 43,
     "adulto": 65,
-    "fumo": 122,
+    "fumo": 115,
     "bebe_seguranca": 105,
-    "repetido_14d": 31
+    "repetido_14d": 11
   },
   "gerados": [
     {
-      "id": "495113560-58255360638",
-      "quando": "2026-12-24T05:55:19+00:00",
-      "titulo": "Caderno Scrapbook 15x21cm Preto Capa Dura Com Opção de Canetas de Gel | Álbum DIY Presente Criativo",
-      "preco": 27.4,
-      "nicho": "amigo secreto",
-      "gancho": "Expectativa zero, chegou isso",
-      "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mo06m1cq90cg1f",
-      "preco_original": 68.5,
+      "id": "19698675065",
+      "quando": "2026-12-24T20:34:14+00:00",
+      "titulo": "Caneca com Alça Disney Mickey Minnie Infantil 360 ml Personagens Plasútil",
+      "preco": 14.9,
+      "nicho": "caneca",
+      "gancho": "Reação ao preço real",
+      "fonte": "oficial",
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcusjm7mrho2d1",
+      "preco_original": 39.9,
       "arquivos": [
-        "20261224-0555-1-capa.png",
-        "20261224-0555-1.mp4"
+        "20261224-2034-1-capa.png",
+        "20261224-2034-1.mp4"
       ],
       "publicado": false
     }
