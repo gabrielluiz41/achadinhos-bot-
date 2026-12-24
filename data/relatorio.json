@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-23T20:33:56+00:00",
+  "quando": "2026-12-24T01:20:45+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 298,
+      "produtos": 300,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
+      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110298,
+  "candidatos": 110300,
   "bloqueios": {
-    "preco_ou_estoque": 27988,
-    "categoria": 2166,
-    "armas": 456,
-    "saude": 492,
-    "fumo": 135,
-    "desconto_suspeito": 693,
-    "adulto": 52,
-    "replica": 244,
-    "bebe_seguranca": 92,
-    "repetido_14d": 14,
-    "qualidade": 65
+    "preco_ou_estoque": 27970,
+    "categoria": 2111,
+    "armas": 443,
+    "saude": 456,
+    "replica": 235,
+    "desconto_suspeito": 669,
+    "qualidade": 43,
+    "adulto": 65,
+    "fumo": 115,
+    "bebe_seguranca": 105,
+    "repetido_14d": 10
   },
   "gerados": [
     {
-      "id": "43923548735",
-      "quando": "2026-12-23T20:33:56+00:00",
-      "titulo": "Arranhador Para Gatos Poste Com Brinquedo Duplo Cor Preto",
-      "preco": 19.99,
-      "nicho": "pet",
-      "gancho": "Natal inteiro gastando pouco",
+      "id": "22597184064",
+      "quando": "2026-12-24T01:20:45+00:00",
+      "titulo": "Decoração Arvore de Natal 4 Lindas Estrelas Natalinas Vermelhas",
+      "preco": 9.9,
+      "nicho": "arvore de natal",
+      "gancho": "Amigo secreto resolvido",
       "fonte": "oficial",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gs-mfo392a1ophnff",
-      "preco_original": 61.65,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk2-lp6ktt2cct8uea",
+      "preco_original": 26.9,
       "arquivos": [
-        "20261223-2033-1-capa.png",
-        "20261223-2033-1.mp4"
+        "20261224-0120-1-capa.png",
+        "20261224-0120-1.mp4"
       ],
       "publicado": false
     }
