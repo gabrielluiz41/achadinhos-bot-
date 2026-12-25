@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-24T20:34:14+00:00",
+  "quando": "2026-12-25T01:14:11+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 300,
+      "produtos": 573,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; toalha de mesa natal: 10000 error [10000]: System Error"
+      "erro": "papel de presente: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110300,
+  "candidatos": 110573,
   "bloqueios": {
-    "preco_ou_estoque": 27967,
-    "categoria": 2111,
-    "armas": 443,
-    "saude": 458,
-    "replica": 236,
-    "desconto_suspeito": 661,
-    "qualidade": 43,
-    "adulto": 65,
-    "fumo": 115,
+    "preco_ou_estoque": 27983,
+    "categoria": 2167,
+    "desconto_suspeito": 727,
+    "armas": 454,
+    "saude": 476,
+    "replica": 229,
     "bebe_seguranca": 105,
-    "repetido_14d": 11
+    "fumo": 130,
+    "adulto": 57,
+    "qualidade": 48,
+    "repetido_14d": 24
   },
   "gerados": [
     {
-      "id": "19698675065",
-      "quando": "2026-12-24T20:34:14+00:00",
-      "titulo": "Caneca com Alça Disney Mickey Minnie Infantil 360 ml Personagens Plasútil",
-      "preco": 14.9,
-      "nicho": "caneca",
-      "gancho": "Reação ao preço real",
-      "fonte": "oficial",
+      "id": "1495626487-18198318921",
+      "quando": "2026-12-25T01:14:11+00:00",
+      "titulo": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
+      "preco": 119.99,
+      "nicho": "arvore de natal",
+      "gancho": "Errei feio esse preço",
+      "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcusjm7mrho2d1",
-      "preco_original": 39.9,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
+      "preco_original": 255.3,
       "arquivos": [
-        "20261224-2034-1-capa.png",
-        "20261224-2034-1.mp4"
+        "20261225-0114-1-capa.png",
+        "20261225-0114-1.mp4"
       ],
       "publicado": false
     }
