@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-26T01:03:29+00:00",
+  "quando": "2026-12-26T05:42:16+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 250,
+      "produtos": 798,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,39 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; caneca: 10000 error [10000]: System Error; climatizador: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110250,
+  "candidatos": 110798,
   "bloqueios": {
-    "preco_ou_estoque": 27794,
-    "desconto_suspeito": 664,
+    "preco_ou_estoque": 27810,
+    "desconto_suspeito": 705,
     "categoria": 2151,
-    "saude": 494,
+    "saude": 497,
     "adulto": 47,
-    "replica": 258,
-    "armas": 458,
+    "replica": 261,
+    "armas": 459,
     "bebe_seguranca": 124,
-    "fumo": 125,
-    "qualidade": 33,
-    "repetido_14d": 9,
-    "sem_foto_boa": 1
+    "fumo": 133,
+    "qualidade": 34,
+    "repetido_14d": 24
   },
   "gerados": [
     {
-      "id": "25341680569",
-      "quando": "2026-12-26T01:03:29+00:00",
-      "titulo": "NAGARAKU DIY Extensão De Cílios Segmentados Volume Natural Isqueiro Pacotes Maquiagem Ferramentas De Beleza Autoenxertia",
-      "preco": 16.95,
-      "nicho": "maquiagem",
-      "gancho": "Make de loja, preço baixo",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7qukw-li13skcclspq58",
-      "preco_original": 48.41,
+      "id": "733998429-20297618642",
+      "quando": "2026-12-26T05:42:16+00:00",
+      "titulo": "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chamada monitor de frequência",
+      "preco": 21.98,
+      "nicho": "smartwatch",
+      "gancho": "Dona Cida fez a conta",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lqqgjmiq5mao68",
+      "preco_original": 70.9,
       "arquivos": [
-        "20261226-0103-1-capa.png",
-        "20261226-0103-1.mp4"
+        "20261226-0542-1-capa.png",
+        "20261226-0542-1.mp4"
       ],
       "publicado": false
     }
