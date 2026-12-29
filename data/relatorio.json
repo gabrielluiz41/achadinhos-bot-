@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-29T00:09:26+00:00",
+  "quando": "2026-12-29T03:36:32+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 349,
+      "produtos": 574,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "caneca: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error; smartwatch: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110349,
+  "candidatos": 110574,
   "bloqueios": {
-    "preco_ou_estoque": 28126,
-    "saude": 500,
+    "preco_ou_estoque": 28130,
+    "saude": 502,
     "categoria": 2156,
-    "desconto_suspeito": 744,
+    "desconto_suspeito": 751,
     "bebe_seguranca": 115,
-    "replica": 248,
+    "replica": 251,
     "armas": 454,
     "adulto": 67,
-    "fumo": 116,
-    "qualidade": 37,
-    "repetido_14d": 10
+    "fumo": 124,
+    "qualidade": 38,
+    "repetido_14d": 16
   },
   "gerados": [
     {
-      "id": "45964865201",
-      "quando": "2026-12-29T00:09:26+00:00",
-      "titulo": "Kit Potes de Vidro Com Rolha Cortiça 100ml Temperos Condimentos Vela Artesanal Lembrancinhas Doces - Rizzo Distribuidora",
-      "preco": 29.9,
-      "nicho": "amigo secreto",
-      "gancho": "Barato ou caro? Chuta aí",
-      "fonte": "oficial",
-      "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mr36jp1nev45f9",
-      "preco_original": 79.98,
+      "id": "1049584869-23592921540",
+      "quando": "2026-12-29T03:36:32+00:00",
+      "titulo": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
+      "preco": 13.88,
+      "nicho": "pet",
+      "gancho": "Não acredito nesse preço",
+      "fonte": "openapi",
+      "oficial": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
+      "preco_original": 38.56,
       "arquivos": [
-        "20261229-0009-1-capa.png",
-        "20261229-0009-1.mp4"
+        "20261229-0336-1-capa.png",
+        "20261229-0336-1.mp4"
       ],
       "publicado": false
     }
