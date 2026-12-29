@@ -1,5 +1,5 @@
 {
-  "quando": "2026-12-29T03:36:32+00:00",
+  "quando": "2026-12-29T06:57:28+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 574,
+      "produtos": 874,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "caneca: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error; smartwatch: 10000 error [10000]: System Error"
+      "erro": "amigo secreto: 10000 error [10000]: System Error; mini liquidificador: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110574,
+  "candidatos": 110874,
   "bloqueios": {
-    "preco_ou_estoque": 28130,
-    "saude": 502,
+    "preco_ou_estoque": 28139,
+    "saude": 503,
     "categoria": 2156,
-    "desconto_suspeito": 751,
+    "desconto_suspeito": 789,
     "bebe_seguranca": 115,
     "replica": 251,
     "armas": 454,
     "adulto": 67,
     "fumo": 124,
     "qualidade": 38,
-    "repetido_14d": 16
+    "repetido_14d": 28
   },
   "gerados": [
     {
-      "id": "1049584869-23592921540",
-      "quando": "2026-12-29T03:36:32+00:00",
-      "titulo": "Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios",
-      "preco": 13.88,
-      "nicho": "pet",
-      "gancho": "Não acredito nesse preço",
-      "fonte": "openapi",
-      "oficial": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-msfuvaxcfdvq37",
-      "preco_original": 38.56,
+      "id": "44520104567",
+      "quando": "2026-12-29T06:57:28+00:00",
+      "titulo": "Pisca Pisca LED 100 Luzes 10 Metros Fio Verde 8 Funções Quente e Frio para Festa e Decoração Natal",
+      "preco": 21.9,
+      "nicho": "fita led",
+      "gancho": "Top 3 abaixo de 20",
+      "fonte": "oficial",
+      "oficial": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-muwf35hubhmr61",
+      "preco_original": 69.9,
       "arquivos": [
-        "20261229-0336-1-capa.png",
-        "20261229-0336-1.mp4"
+        "20261229-0657-1-capa.png",
+        "20261229-0657-1.mp4"
       ],
       "publicado": false
     }
