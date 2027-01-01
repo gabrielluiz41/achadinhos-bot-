@@ -1,5 +1,5 @@
 {
-  "quando": "2027-01-01T01:51:42+00:00",
+  "quando": "2027-01-01T06:38:16+00:00",
   "fontes": {
     "oficial": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "openapi": {
       "ok": true,
-      "produtos": 599,
+      "produtos": 797,
       "colunas": [
         "itemId",
         "shopId",
@@ -75,38 +75,38 @@
         "commissionRate",
         "productCatIds"
       ],
-      "erro": "arvore de natal: 10000 error [10000]: System Error; enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error"
+      "erro": "enfeite de natal: 10000 error [10000]: System Error; papel de presente: 10000 error [10000]: System Error; climatizador: 10000 error [10000]: System Error"
     }
   },
-  "candidatos": 110599,
+  "candidatos": 110797,
   "bloqueios": {
-    "preco_ou_estoque": 27948,
+    "preco_ou_estoque": 27965,
     "categoria": 2230,
     "saude": 494,
-    "armas": 462,
-    "desconto_suspeito": 725,
-    "replica": 253,
+    "armas": 463,
+    "desconto_suspeito": 737,
+    "replica": 254,
     "fumo": 123,
     "bebe_seguranca": 123,
     "adulto": 49,
     "qualidade": 50,
-    "repetido_14d": 13
+    "repetido_14d": 21
   },
   "gerados": [
     {
-      "id": "908280603-23793592187",
-      "quando": "2027-01-01T01:51:42+00:00",
-      "titulo": "Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete Higiênico Cachorro Grande Banheiro",
-      "preco": 21.06,
-      "nicho": "pet",
-      "gancho": "Dona Cida não aprovou isso",
+      "id": "1573953914-23998775294",
+      "quando": "2027-01-01T06:38:16+00:00",
+      "titulo": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
+      "preco": 69.99,
+      "nicho": "caixa de som",
+      "gancho": "Som alto, preço baixo",
       "fonte": "openapi",
       "oficial": true,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqymtyu5p1ia4",
-      "preco_original": 39.0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqdt1hw2dc3ba",
+      "preco_original": 199.97,
       "arquivos": [
-        "20270101-0151-1-capa.png",
-        "20270101-0151-1.mp4"
+        "20270101-0638-1-capa.png",
+        "20270101-0638-1.mp4"
       ],
       "publicado": false
     }
